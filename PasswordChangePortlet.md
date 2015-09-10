@@ -1,4 +1,6 @@
-#labels password,ldap,domino
+
+
+
 
 # Introduction 
 
@@ -10,4 +12,4 @@ The portlet should only be accessible when the user is authenticated with e-iden
 
 Below is an activity diagram illustrating the flow:
 
-[[https://oppna-program-account-management.googlecode.com/svn/wiki/images/change_password.png]]
+https://oppna-program-account-management.googlecode.com/svn/wiki/images/change_password.png
